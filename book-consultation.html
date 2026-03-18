@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book a Free Strategy Consultation — Tech Visionex</title>
+  <meta name="description" content="Book a free 30-minute strategy consultation with Salman Shaikh. Get a personalised growth roadmap for your business — digital marketing, automation, and education.">
+  <meta name="keywords" content="free consultation, strategy session, digital marketing consultation, business growth consultation, Tech Visionex">
+  <meta property="og:title" content="Book a Free Strategy Consultation — Tech Visionex">
+  <meta property="og:description" content="30-minute free consultation with Salman Shaikh. Get your personalised growth roadmap.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://techvisionex.com/book-consultation.html">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <style>
+    .booking-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: 60px; align-items: start; }
+    @media(max-width:900px){ .booking-grid{grid-template-columns:1fr;} }
+    .booking-info-card { background: var(--dark-card); border: 1px solid var(--glass-border); border-radius: 20px; padding: 36px; position: sticky; top: 100px; }
+    .booking-form-card { background: var(--white); border: 1px solid var(--light-gray); border-radius: 20px; padding: 40px; box-shadow: 0 20px 60px rgba(10,36,99,0.07); }
+    .what-item { display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid rgba(0,217,255,0.08); }
+    .what-item:last-child { border-bottom: none; }
+    .time-slots { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; margin-top: 8px; }
+    .time-slot { padding: 10px; background: var(--off-white); border: 1.5px solid var(--light-gray); border-radius: 8px; text-align: center; font-size: 13px; font-weight: 600; cursor: pointer; transition: var(--transition); color: var(--slate); }
+    .time-slot:hover, .time-slot.selected { background: rgba(0,217,255,0.08); border-color: var(--cyber-cyan); color: var(--electric-blue); }
+    .steps-row { display: flex; gap: 0; margin-bottom: 60px; }
+    .step-item { flex: 1; text-align: center; position: relative; }
+    .step-item::after { content: '→'; position: absolute; right: -8px; top: 14px; color: rgba(0,217,255,0.4); font-size: 18px; }
+    .step-item:last-child::after { display: none; }
+    .step-dot { width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, var(--cyber-cyan), var(--electric-blue)); display: flex; align-items: center; justify-content: center; margin: 0 auto 10px; font-size: 16px; box-shadow: var(--glow-cyan); }
+    .step-label { font-size: 11px; color: #6B7A99; font-weight: 600; }
+    #booking-success { display: none; text-align: center; padding: 40px; }
+  </style>
+</head>
+<body>
+<nav class="navbar scrolled">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><img src="images/logo-dark.svg" alt="Tech Visionex" class="nav-logo-img"></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="academy.html">Academy</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+    </ul>
+    <div class="hamburger"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="page-hero-glow"></div>
+  <div class="hero-grid"></div>
+  <span class="section-tag" style="position:relative;z-index:1;">100% Free · No Obligation</span>
+  <h1 style="margin-top:12px;">Book Your <span>Strategy Consultation</span></h1>
+  <p>30 minutes with Salman Shaikh. Walk away with a clear, personalised growth roadmap — completely free.</p>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section-white" style="padding:60px 5%;">
+  <div class="container">
+    <div class="steps-row fade-up">
+      <div class="step-item">
+        <div class="step-dot">📋</div>
+        <div style="font-size:12px; font-weight:700; color:var(--slate); margin-bottom:4px;">Fill the Form</div>
+        <div class="step-label">Tell us about your business</div>
+      </div>
+      <div class="step-item">
+        <div class="step-dot">📧</div>
+        <div style="font-size:12px; font-weight:700; color:var(--slate); margin-bottom:4px;">Get Confirmation</div>
+        <div class="step-label">Receive email within 2 hours</div>
+      </div>
+      <div class="step-item">
+        <div class="step-dot">📅</div>
+        <div style="font-size:12px; font-weight:700; color:var(--slate); margin-bottom:4px;">Calendar Invite</div>
+        <div class="step-label">Google Meet / Zoom link sent</div>
+      </div>
+      <div class="step-item">
+        <div class="step-dot">🚀</div>
+        <div style="font-size:12px; font-weight:700; color:var(--slate); margin-bottom:4px;">Strategy Session</div>
+        <div class="step-label">Your personalised roadmap</div>
+      </div>
+    </div>
+
+    <div class="booking-grid">
+      <!-- LEFT: Info -->
+      <div class="booking-info-card fade-up">
+        <h3 style="font-family:var(--font-heading); font-size:1.2rem; font-weight:800; color:var(--white); margin-bottom:6px;">What We'll Cover</h3>
+        <p style="font-size:0.85rem; color:rgba(255,255,255,0.5); margin-bottom:24px;">Your 30-minute session is structured for maximum value.</p>
+
+        <div class="what-item">
+          <div style="font-size:1.6rem; flex-shrink:0;">🔍</div>
+          <div>
+            <div style="font-weight:700; color:var(--white); font-size:0.92rem;">Business Diagnosis (10 min)</div>
+            <div style="font-size:0.82rem; color:rgba(255,255,255,0.5); margin-top:3px;">We audit your current marketing, systems, and biggest bottlenecks.</div>
+          </div>
+        </div>
+        <div class="what-item">
+          <div style="font-size:1.6rem; flex-shrink:0;">🎯</div>
+          <div>
+            <div style="font-weight:700; color:var(--white); font-size:0.92rem;">Growth Opportunities (10 min)</div>
+            <div style="font-size:0.82rem; color:rgba(255,255,255,0.5); margin-top:3px;">Identify your top 3 quick-win opportunities for revenue and efficiency.</div>
+          </div>
+        </div>
+        <div class="what-item">
+          <div style="font-size:1.6rem; flex-shrink:0;">🗺️</div>
+          <div>
+            <div style="font-weight:700; color:var(--white); font-size:0.92rem;">Your Roadmap (10 min)</div>
+            <div style="font-size:0.82rem; color:rgba(255,255,255,0.5); margin-top:3px;">A clear 90-day action plan tailored to your goals and resources.</div>
+          </div>
+        </div>
+
+        <div style="margin-top:28px; padding:16px; background:rgba(0,217,255,0.06); border-radius:12px; border:1px solid rgba(0,217,255,0.15);">
+          <div style="font-size:0.85rem; font-weight:700; color:var(--cyber-cyan); margin-bottom:8px;">✨ You'll walk away with:</div>
+          <ul style="list-style:none; display:flex; flex-direction:column; gap:6px;">
+            <li style="font-size:0.82rem; color:rgba(255,255,255,0.6); display:flex; gap:8px;"><span style="color:var(--cyber-cyan);">→</span> Clarity on your #1 growth lever</li>
+            <li style="font-size:0.82rem; color:rgba(255,255,255,0.6); display:flex; gap:8px;"><span style="color:var(--cyber-cyan);">→</span> A 90-day action plan PDF</li>
+            <li style="font-size:0.82rem; color:rgba(255,255,255,0.6); display:flex; gap:8px;"><span style="color:var(--cyber-cyan);">→</span> Service recommendations (if relevant)</li>
+            <li style="font-size:0.82rem; color:rgba(255,255,255,0.6); display:flex; gap:8px;"><span style="color:var(--cyan);">→</span> Zero sales pressure — 100% value</li>
+          </ul>
+        </div>
+
+        <div style="margin-top:20px; display:flex; align-items:center; gap:12px; padding:16px; background:rgba(255,107,53,0.06); border:1px solid rgba(255,107,53,0.15); border-radius:12px;">
+          <div style="width:48px; height:48px; background:linear-gradient(135deg,var(--cyber-cyan),var(--electric-blue)); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:20px; flex-shrink:0;">👨‍💻</div>
+          <div>
+            <div style="font-weight:700; color:var(--white); font-size:0.88rem;">Salman Shaikh</div>
+            <div style="font-size:0.78rem; color:var(--cyber-cyan);">Founder & CEO, Tech Visionex</div>
+            <div style="font-size:0.75rem; color:rgba(255,255,255,0.4); margin-top:2px;">Digital Marketer · Automation Architect</div>
+          </div>
+        </div>
+
+        <div style="margin-top:20px; text-align:center;">
+          <div style="font-size:0.8rem; color:rgba(255,255,255,0.4);">📅 Available Mon–Sat · 10AM–6PM IST</div>
+          <div style="font-size:0.8rem; color:rgba(255,255,255,0.4); margin-top:4px;">🌐 Google Meet or Zoom · 30 minutes</div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Form -->
+      <div class="booking-form-card fade-up delay-2">
+        <div id="booking-success">
+          <div style="font-size:4rem; margin-bottom:16px;">🎉</div>
+          <h3 style="font-family:var(--font-heading); font-size:1.5rem; font-weight:800; color:var(--slate); margin-bottom:12px;">Consultation Booked!</h3>
+          <p style="color:#6B7A99; margin-bottom:24px;">We've received your booking request. You'll receive a confirmation email with the calendar invite and meeting link within 2 hours.</p>
+          <a href="index.html" class="btn-primary">← Back to Home</a>
+        </div>
+
+        <form class="consultation-form" id="consultationForm">
+          <h3 style="font-family:var(--font-heading); font-size:1.3rem; font-weight:800; color:var(--slate); margin-bottom:6px;">Book Your Free Session</h3>
+          <p style="color:#6B7A99; font-size:0.88rem; margin-bottom:28px;">Fill in the details below and we'll confirm your slot within 2 hours.</p>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name *</label>
+              <input type="text" name="first_name" placeholder="Rahul" required />
+            </div>
+            <div class="form-group">
+              <label>Last Name *</label>
+              <input type="text" name="last_name" placeholder="Mehta" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Email Address *</label>
+              <input type="email" name="email" placeholder="rahul@company.com" required />
+            </div>
+            <div class="form-group">
+              <label>WhatsApp Number *</label>
+              <input type="tel" name="phone" placeholder="+91 98765 43210" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Business / Company Name *</label>
+            <input type="text" name="company" placeholder="Your company or project name" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Business Type *</label>
+              <select name="business_type" required>
+                <option value="">Select...</option>
+                <option>Startup / Early Stage</option>
+                <option>Small Business (SMB)</option>
+                <option>E-Commerce Brand</option>
+                <option>Coach / Trainer / Educator</option>
+                <option>Corporate / Enterprise</option>
+                <option>Freelancer / Solopreneur</option>
+                <option>Nonprofit / NGO</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Monthly Revenue Range</label>
+              <select name="revenue">
+                <option value="">Select range...</option>
+                <option>Pre-revenue</option>
+                <option>Under ₹1L/month</option>
+                <option>₹1L – ₹5L/month</option>
+                <option>₹5L – ₹20L/month</option>
+                <option>₹20L+/month</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>What's Your #1 Challenge Right Now? *</label>
+            <select name="challenge" required>
+              <option value="">Select your biggest challenge...</option>
+              <option>Marketing doesn't convert / Low ROI on ads</option>
+              <option>Not enough leads / low visibility</option>
+              <option>Operations too manual / no automation</option>
+              <option>Team lacks digital marketing skills</option>
+              <option>Need to scale but don't know how</option>
+              <option>Competitor is outperforming us online</option>
+              <option>Website doesn't generate business</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Which Service Are You Most Interested In?</label>
+            <select name="service_interest">
+              <option value="">Select service...</option>
+              <option>Digital Marketing & Branding</option>
+              <option>Automation Systems (CRM/Workflows)</option>
+              <option>Website Design & Development</option>
+              <option>Education / Mentorship Programs</option>
+              <option>Community Membership</option>
+              <option>Strategic Partnership</option>
+              <option>Not sure — need guidance</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Preferred Date *</label>
+            <input type="date" name="preferred_date" required />
+          </div>
+          <div class="form-group">
+            <label>Preferred Time Slot *</label>
+            <div class="time-slots">
+              <div class="time-slot" onclick="selectSlot(this, '10:00 AM')">10:00 AM</div>
+              <div class="time-slot" onclick="selectSlot(this, '11:00 AM')">11:00 AM</div>
+              <div class="time-slot" onclick="selectSlot(this, '12:00 PM')">12:00 PM</div>
+              <div class="time-slot" onclick="selectSlot(this, '2:00 PM')">2:00 PM</div>
+              <div class="time-slot" onclick="selectSlot(this, '3:00 PM')">3:00 PM</div>
+              <div class="time-slot" onclick="selectSlot(this, '4:00 PM')">4:00 PM</div>
+              <div class="time-slot" onclick="selectSlot(this, '5:00 PM')">5:00 PM</div>
+              <div class="time-slot" onclick="selectSlot(this, '6:00 PM')">6:00 PM</div>
+              <div class="time-slot" onclick="selectSlot(this, 'Flexible')">Flexible</div>
+            </div>
+            <input type="hidden" name="preferred_time" id="selectedTime" required />
+          </div>
+          <div class="form-group">
+            <label>Tell us about your goals (optional)</label>
+            <textarea name="goals" placeholder="What would you like to achieve in the next 90 days? What does success look like for your business?"></textarea>
+          </div>
+          <div style="display:flex; align-items:flex-start; gap:10px; margin-bottom:20px;">
+            <input type="checkbox" id="terms" name="terms_agreed" value="yes" style="width:16px; height:16px; margin-top:3px; accent-color:var(--electric-blue);" required />
+            <label for="terms" style="font-size:0.83rem; color:#6B7A99; font-weight:400;">I agree to the <a href="terms.html" style="color:var(--electric-blue);">Terms & Conditions</a> and <a href="privacy.html" style="color:var(--electric-blue);">Privacy Policy</a>. I understand this is a free, no-obligation consultation.</label>
+          </div>
+          <button type="submit" class="btn-primary" style="width:100%; justify-content:center; padding:16px; font-size:15px;">🚀 Book My Free Consultation</button>
+          <p style="font-size:0.78rem; color:#9BA3B8; text-align:center; margin-top:10px;">📧 Confirmation email sent within 2 hours · 🔒 Your data is safe with us</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="section-dark" style="padding:60px 5%;">
+  <div class="container">
+    <div style="max-width:700px; margin:0 auto; text-align:center;">
+      <div style="font-size:2.5rem; color:#FFB800; margin-bottom:16px;">★★★★★</div>
+      <p style="font-size:1.1rem; font-style:italic; color:rgba(255,255,255,0.8); line-height:1.8; margin-bottom:24px;">"The free strategy session with Salman was genuinely one of the most valuable 30 minutes I've spent for my business. I came in confused about where to focus, and left with a clear 90-day plan. No sales pitch — just pure value."</p>
+      <div style="display:flex; align-items:center; justify-content:center; gap:12px;">
+        <div style="width:48px; height:48px; background:linear-gradient(135deg,var(--cyber-cyan),var(--electric-blue)); border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:700; color:white; font-family:var(--font-heading);">P</div>
+        <div style="text-align:left;">
+          <div style="font-weight:700; color:var(--white); font-size:0.92rem;">Priya Sharma</div>
+          <div style="font-size:0.8rem; color:rgba(255,255,255,0.4);">Business Coach, Delhi</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="newsletter-section">
+  <div class="newsletter-inner fade-up">
+    <span class="section-tag" style="background:rgba(0,217,255,0.15);">Free Value</span>
+    <h2>Not ready to book yet? <span style="color:var(--cyber-cyan);">Get the Newsletter</span></h2>
+    <p>Weekly growth insights, tips and strategies — completely free.</p>
+    <form class="newsletter-form"><input type="email" placeholder="Enter your email" required /><button type="submit" class="btn-primary">Subscribe</button></form>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand"><a href="index.html" class="nav-logo"><img src="images/logo-dark.svg" alt="Tech Visionex" class="nav-logo-img"></a><p>India's complete growth ecosystem.</p><div class="footer-social"><a href="#" class="social-btn">in</a><a href="#" class="social-btn">𝕏</a><a href="#" class="social-btn">▶</a><a href="#" class="social-btn">📷</a></div></div>
+    <div class="footer-col"><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div class="footer-col"><h4>Legal</h4><ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms & Conditions</a></li><li><a href="sheets-setup.html">Sheets Setup</a></li></ul></div>
+    <div class="footer-col"><h4>Contact</h4><ul><li><a href="mailto:hello@techvisionex.com">hello@techvisionex.com</a></li><li><a href="contact.html">Contact Page</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2025 Tech Visionex. All Rights Reserved.</span><span>Built with 💙 by Salman Shaikh</span></div>
+</footer>
+
+<div class="whatsapp-float"><span class="whatsapp-tooltip">Book via WhatsApp</span><a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Salman!%20I%27d%20like%20to%20book%20a%20free%20strategy%20consultation." target="_blank" class="whatsapp-btn">💬</a></div>
+
+<script>
+function selectSlot(el, time) {
+  document.querySelectorAll('.time-slot').forEach(s => s.classList.remove('selected'));
+  el.classList.add('selected');
+  document.getElementById('selectedTime').value = time;
+}
+// Set min date to today
+document.addEventListener('DOMContentLoaded', () => {
+  const d = document.querySelector('input[type="date"]');
+  if(d) { const t = new Date(); t.setDate(t.getDate()+1); d.min = t.toISOString().split('T')[0]; }
+});
+</script>
+<script src="js/main.js"></script>
+<script src="js/sheets.js"></script>
+</body>
+</html>

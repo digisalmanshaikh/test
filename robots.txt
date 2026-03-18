@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Disallow admin/setup pages
+Disallow: /sheets-setup.html
+Disallow: /create_service_pages.py
+
+Sitemap: https://techvisionex.com/sitemap.xml

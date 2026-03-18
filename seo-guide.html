@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SEO Setup Guide — Tech Visionex</title>
+  <link rel="stylesheet" href="css/style.css"/><link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <style>
+    .guide-body{max-width:860px;margin:0 auto;padding:120px 5% 80px;}
+    .task{display:flex;gap:14px;padding:16px;background:var(--white);border:1px solid var(--light-gray);border-radius:12px;margin-bottom:12px;transition:var(--transition);}
+    .task:hover{border-color:rgba(0,217,255,0.3);box-shadow:0 6px 20px rgba(10,36,99,0.06);}
+    .task-check{width:24px;height:24px;border-radius:6px;border:2px solid var(--light-gray);flex-shrink:0;margin-top:2px;cursor:pointer;transition:var(--transition);}
+    .task-check.done{background:var(--cyber-cyan);border-color:var(--cyber-cyan);}
+    .task-title{font-weight:700;font-size:0.92rem;color:var(--slate);margin-bottom:4px;}
+    .task-desc{font-size:0.84rem;color:#6B7A99;line-height:1.6;}
+    .priority{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:3px 8px;border-radius:50px;margin-bottom:8px;display:inline-block;}
+    .p-high{background:rgba(255,68,68,0.1);color:#ff4444;}
+    .p-med{background:rgba(255,184,0,0.1);color:#FFB800;}
+    .p-low{background:rgba(37,211,102,0.1);color:#25D366;}
+    pre{background:#0f1923;color:#00D9FF;padding:16px;border-radius:10px;font-size:12px;overflow-x:auto;margin:8px 0;border:1px solid rgba(0,217,255,0.15);}
+    code{background:rgba(0,217,255,0.08);color:var(--electric-blue);padding:2px 8px;border-radius:4px;font-size:12px;}
+    h2{font-family:var(--font-heading);font-size:1.2rem;font-weight:800;color:var(--slate);margin:40px 0 16px;padding-top:20px;border-top:1px solid var(--light-gray);}
+    h2:first-of-type{border-top:none;margin-top:0;}
+    p{font-size:0.92rem;color:#4A5568;line-height:1.7;margin:8px 0;}
+  </style>
+</head>
+<body>
+<nav class="navbar scrolled"><div class="nav-inner">
+  <a href="index.html" class="nav-logo"><img src="images/logo-dark.svg" alt="Tech Visionex" class="nav-logo-img"></a>
+  <ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="contact.html" class="nav-cta">Contact</a></li></ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</div></nav>
+
+<div class="guide-body">
+  <span class="section-tag">Developer Guide</span>
+  <h1 class="section-title" style="margin-top:12px;">Complete <span>SEO Checklist</span></h1>
+  <p style="font-size:1rem;color:#6B7A99;margin-bottom:40px;">Everything already built into your website + the steps you need to take after deployment to fully rank on Google.</p>
+
+  <h2>✅ Already Done For You</h2>
+  <p>These SEO elements are already implemented in your Tech Visionex website:</p>
+
+  <div class="task"><div class="task-check done"></div><div><div class="task-title">Meta Title & Description on every page</div><div class="task-desc">All 22 pages have unique, keyword-optimised title tags and meta descriptions.</div></div></div>
+  <div class="task"><div class="task-check done"></div><div><div class="task-title">Open Graph & Twitter Card meta tags</div><div class="task-desc">Social sharing previews are configured on all pages with title, description, and image.</div></div></div>
+  <div class="task"><div class="task-check done"></div><div><div class="task-title">Schema.org JSON-LD structured data</div><div class="task-desc">Organization schema with founder, address, and contact info on main pages.</div></div></div>
+  <div class="task"><div class="task-check done"></div><div><div class="task-title">Canonical URLs on all pages</div><div class="task-desc">Prevents duplicate content issues with rel="canonical" on every page.</div></div></div>
+  <div class="task"><div class="task-check done"></div><div><div class="task-title">sitemap.xml with 22 URLs</div><div class="task-desc">XML sitemap with priorities and update frequencies for all pages.</div></div></div>
+  <div class="task"><div class="task-check done"></div><div><div class="task-title">robots.txt</div><div class="task-desc">Configured to allow all crawlers, block setup pages, and point to sitemap.</div></div></div>
+  <div class="task"><div class="task-check done"></div><div><div class="task-title">Mobile-responsive design (mobile-first)</div><div class="task-desc">All pages are fully responsive — critical Google ranking factor.</div></div></div>
+  <div class="task"><div class="task-check done"></div><div><div class="task-title">Semantic HTML structure (H1→H2→H3)</div><div class="task-desc">Proper heading hierarchy on all pages for crawl clarity.</div></div></div>
+  <div class="task"><div class="task-check done"></div><div><div class="task-title">Alt text on all images</div><div class="task-desc">All img tags include descriptive alt attributes for image SEO.</div></div></div>
+  <div class="task"><div class="task-check done"></div><div><div class="task-title">Internal linking structure</div><div class="task-desc">All pages are linked from navigation, footer, and contextual CTAs.</div></div></div>
+
+  <h2>🔴 High Priority — Do These First (After Deploying)</h2>
+
+  <div class="task"><div class="task-check"></div><div>
+    <span class="priority p-high">High</span>
+    <div class="task-title">1. Submit sitemap to Google Search Console</div>
+    <div class="task-desc">Go to <a href="https://search.google.com/search-console" target="_blank" style="color:var(--electric-blue);">search.google.com/search-console</a> → Add property → Add your domain → Verify ownership → Go to Sitemaps → Submit: <code>https://techvisionex.com/sitemap.xml</code></div>
+  </div></div>
+
+  <div class="task"><div class="task-check"></div><div>
+    <span class="priority p-high">High</span>
+    <div class="task-title">2. Set up Google Analytics 4 (GA4)</div>
+    <div class="task-desc">Create a GA4 property at analytics.google.com. Then add this code to the &lt;head&gt; of all pages (replace G-XXXXXXXX with your ID):
+    <pre>&lt;script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXX"&gt;&lt;/script&gt;
+&lt;script&gt;window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXX');&lt;/script&gt;</pre></div>
+  </div></div>
+
+  <div class="task"><div class="task-check"></div><div>
+    <span class="priority p-high">High</span>
+    <div class="task-title">3. Update all canonical URLs with your real domain</div>
+    <div class="task-desc">Find and replace <code>https://techvisionex.com</code> in all HTML files with your actual domain if different. Also update the sitemap.xml base URL.</div>
+  </div></div>
+
+  <div class="task"><div class="task-check"></div><div>
+    <span class="priority p-high">High</span>
+    <div class="task-title">4. Create Google Business Profile</div>
+    <div class="task-desc">Go to <a href="https://business.google.com" target="_blank" style="color:var(--electric-blue);">business.google.com</a> and create/claim your listing. Adds local SEO signals and appears in Google Maps searches for Mumbai/Howrah.</div>
+  </div></div>
+
+  <div class="task"><div class="task-check"></div><div>
+    <span class="priority p-high">High</span>
+    <div class="task-title">5. Enable HTTPS / SSL Certificate</div>
+    <div class="task-desc">Make sure your hosting has SSL enabled (all major hosts like Hostinger, Netlify, and Vercel do this automatically). HTTPS is a confirmed Google ranking factor.</div>
+  </div></div>
+
+  <h2>🟡 Medium Priority — Do These in Week 1</h2>
+
+  <div class="task"><div class="task-check"></div><div>
+    <span class="priority p-med">Medium</span>
+    <div class="task-title">6. Add Meta Pixel for remarketing</div>
+    <div class="task-desc">Go to Meta Business Manager → Events Manager → Add Pixel → Copy the base code and add to &lt;head&gt; of all pages. This enables retargeting ads later.</div>
+  </div></div>
+
+  <div class="task"><div class="task-check"></div><div>
+    <span class="priority p-med">Medium</span>
+    <div class="task-title">7. Add LocalBusiness Schema to Contact page</div>
+    <div class="task-desc">Add this JSON-LD to contact.html for local SEO:
+    <pre>{"@context":"https://schema.org","@type":"LocalBusiness","name":"Tech Visionex","image":"https://techvisionex.com/images/logo.svg","url":"https://techvisionex.com","telephone":"+91XXXXXXXXXX","address":{"@type":"PostalAddress","streetAddress":"Howrah","addressLocality":"Howrah","addressRegion":"West Bengal","postalCode":"711101","addressCountry":"IN"},"openingHours":"Mo-Sa 10:00-19:00","priceRange":"₹₹"}</pre></div>
+  </div></div>
+
+  <div class="task"><div class="task-check"></div><div>
+    <span class="priority p-med">Medium</span>
+    <div class="task-title">8. Set up Bing Webmaster Tools</div>
+    <div class="task-desc">Visit <a href="https://www.bing.com/webmasters" target="_blank" style="color:var(--electric-blue);">bing.com/webmasters</a>, add your site, verify, and submit your sitemap. Bing powers DuckDuckGo and other search engines.</div>
+  </div></div>
+
+  <div class="task"><div class="task-check"></div><div>
+    <span class="priority p-med">Medium</span>
+    <div class="task-title">9. Add FAQ Schema to Services and Academy pages</div>
+    <div class="task-desc">FAQ schema unlocks rich snippets in Google search — making your listing bigger and more clickable. Add JSON-LD FAQ schema to pages with Q&A content.</div>
+  </div></div>
+
+  <h2>🟢 Ongoing SEO — Monthly Tasks</h2>
+
+  <div class="task"><div class="task-check"></div><div>
+    <span class="priority p-low">Ongoing</span>
+    <div class="task-title">10. Publish 2-4 blog posts per month</div>
+    <div class="task-desc">Target long-tail keywords like "how to automate marketing in India", "digital marketing for startups Mumbai", "HubSpot setup India". Each post = a new ranking opportunity.</div>
+  </div></div>
+
+  <div class="task"><div class="task-check"></div><div>
+    <span class="priority p-low">Ongoing</span>
+    <div class="task-title">11. Build backlinks through LinkedIn and PR</div>
+    <div class="task-desc">Publish thought-leadership articles on LinkedIn that link back to your website. Guest post on Indian business blogs. Backlinks from high-authority sites boost rankings significantly.</div>
+  </div></div>
+
+  <div class="task"><div class="task-check"></div><div>
+    <span class="priority p-low">Ongoing</span>
+    <div class="task-title">12. Monitor rankings in Google Search Console monthly</div>
+    <div class="task-desc">Check which queries bring impressions and clicks. Optimise pages where you rank position 5–15 — those are quick wins. Add more content to those pages targeting those queries.</div>
+  </div></div>
+
+  <h2>📍 Your Target Keywords (Already Optimised)</h2>
+  <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:16px;">
+    <div style="padding:12px;background:var(--off-white);border-radius:8px;font-size:0.85rem;"><strong>Primary:</strong> "digital marketing agency Mumbai"</div>
+    <div style="padding:12px;background:var(--off-white);border-radius:8px;font-size:0.85rem;"><strong>Primary:</strong> "marketing automation India"</div>
+    <div style="padding:12px;background:var(--off-white);border-radius:8px;font-size:0.85rem;"><strong>Secondary:</strong> "digital marketing courses India"</div>
+    <div style="padding:12px;background:var(--off-white);border-radius:8px;font-size:0.85rem;"><strong>Secondary:</strong> "business automation system India"</div>
+    <div style="padding:12px;background:var(--off-white);border-radius:8px;font-size:0.85rem;"><strong>Long-tail:</strong> "HubSpot setup India"</div>
+    <div style="padding:12px;background:var(--off-white);border-radius:8px;font-size:0.85rem;"><strong>Long-tail:</strong> "Zapier automation Mumbai"</div>
+    <div style="padding:12px;background:var(--off-white);border-radius:8px;font-size:0.85rem;"><strong>Branded:</strong> "Tech Visionex"</div>
+    <div style="padding:12px;background:var(--off-white);border-radius:8px;font-size:0.85rem;"><strong>Branded:</strong> "Salman Shaikh digital marketer"</div>
+  </div>
+
+  <div style="margin-top:40px;"><a href="index.html" class="btn-primary">← Back to Website</a>&nbsp;&nbsp;<a href="sheets-setup.html" class="btn-secondary">Google Sheets Setup →</a></div>
+</div>
+
+<footer><div class="footer-grid"><div class="footer-brand"><a href="index.html" class="nav-logo"><img src="images/logo-dark.svg" alt="Tech Visionex" class="nav-logo-img"></a><p>India's complete growth ecosystem.</p></div><div class="footer-col"><h4>Dev Guides</h4><ul><li><a href="seo-guide.html">SEO Guide</a></li><li><a href="sheets-setup.html">Sheets Setup</a></li></ul></div></div><div class="footer-bottom"><span>© 2025 Tech Visionex. All Rights Reserved.</span></div></footer>
+<div class="whatsapp-float"><span class="whatsapp-tooltip">Chat on WhatsApp</span><a href="https://wa.me/91XXXXXXXXXX" target="_blank" class="whatsapp-btn">💬</a></div>
+<script src="js/main.js"></script>
+</body></html>
